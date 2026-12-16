@@ -1,0 +1,53 @@
+/* ---- Robótica con kidsIOT: añadidos sobre el estilo de Descifrando CoCube ---- */
+:root{--t-pantalla:#4852BF;--t-sonido:#7a3fb0;--t-sensor:#0a6573;--t-juego:#9F42A5;--t-motor:#b06a00;--t-maquina:#c43a24;--t-experto:#1F2A44}
+.tp-pantalla{--t:var(--t-pantalla)}.tp-sonido{--t:var(--t-sonido)}.tp-sensor{--t:var(--t-sensor)}.tp-juego{--t:var(--t-juego)}.tp-motor{--t:var(--t-motor)}.tp-maquina{--t:var(--t-maquina)}
+.chip-new{background:#e8f9ee;border-color:#2BB673;color:#11713a}
+.card-t small.nuevo{display:inline-block;font:700 11px/1 system-ui,sans-serif;background:#2BB673;color:#fff;border-radius:10px;padding:3px 7px;vertical-align:middle;margin-left:4px;text-transform:uppercase;letter-spacing:.04em}
+.mb-sq{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:2px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.tw{overflow-x:auto}.tabla{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95em;background:#fff}
+.tabla th,.tabla td{border:1px solid #c9d3de;padding:8px 10px;text-align:left;vertical-align:top}.tabla th{background:#eef4f8}
+.fig{margin:16px auto;text-align:center;max-width:820px}.fig img{max-width:100%;height:auto;border-radius:12px;background:#fff;border:1.5px solid #c9d3de}
+.chip-col{color:#fff;border-color:var(--ink)}
+.pzs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.pz{background:#fff;border:1.5px solid #c9d3de;border-radius:10px;overflow:hidden}.pz-i{position:relative}.pz-i img{width:100%;display:block}
+.pz-n{position:absolute;top:5px;right:5px;background:var(--acc);color:#fff;font:700 12px system-ui;border-radius:12px;padding:2px 8px}
+.pz-t{font-weight:700;font-size:.88em;margin:6px 8px 2px;line-height:1.25}.pz-u{font-size:.8em;color:var(--muted);margin:0 8px 6px}
+.conecta{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:center;margin:10px 0 18px}
+.conecta img{width:100%;height:auto;border-radius:12px;border:1.5px solid #c9d3de;background:#fff}.conecta p{font-size:1.1rem;line-height:1.6;margin:0}
+@media (max-width:700px){.conecta{grid-template-columns:1fr}}
+.carr{position:relative;margin:12px 0}.carr-t{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:thin;border-radius:12px}
+.sl{flex:0 0 100%;scroll-snap-align:center}.sl img{width:100%;display:block;border-radius:12px;border:1.5px solid #c9d3de}
+.carr-b{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:#fff;font:700 28px/1 system-ui;cursor:pointer}
+.carr-b.prev{left:-10px}.carr-b.next{right:-10px}.carr-b:hover,.carr-b:focus-visible{background:var(--ink);color:#fff}
+.carr-ns{text-align:center;margin:8px 0}.carr-n{display:inline-block;min-width:32px;padding:5px 6px;margin:2px;border:1.5px solid #c9d3de;border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font:700 13px system-ui}
+.carr-n.p{background:#FFCC00;border-color:#d9ad00}.carr-n.on,.carr-n:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.caja-predice{border-left-color:#7C3AED;background:#f4efff}.caja-predice .ico{color:#7C3AED}
+.caja-ciencia{border-left-color:#0E7C66;background:#e6f6f1}.caja-ciencia .ico{color:#0E7C66}
+.caja-mejora{border-left-color:#b06a00;background:#fff6e8}.caja-mejora .ico{color:#b06a00}
+.caja-error{border-left-color:#C2410C;background:#fff1e8}.caja-error .ico{color:#C2410C}
+.niveles{list-style:none;padding:0;display:grid;gap:10px;margin:12px 0}
+.niveles li{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;background:#fff;border:1.5px solid #c9d3de;border-radius:12px;padding:10px 14px}
+.niveles b{display:inline-block;text-align:center;color:#fff;border-radius:16px;padding:5px 10px}
+.nv-b b{background:#2BB673}.nv-m b{background:#d39a00}.nv-e b{background:#E5484D}
+.quiz{padding-left:1.3em}.quiz li{margin:12px 0}.quiz p{margin:.2em 0 .5em;font-weight:700}
+.q-ops{display:flex;flex-wrap:wrap;gap:8px}.q-op{font:600 15px system-ui;padding:9px 14px;border:1.5px solid #c9d3de;border-radius:10px;background:#fff;cursor:pointer}
+.q-op:hover{border-color:var(--acc2)}.q-op.bien{background:#e3f7ea;border-color:#2BB673}.q-op.bien::after{content:" ✓"}.q-op.mal{background:#fdecec;border-color:#E5484D}.q-op.mal::after{content:" ✗"}
+.agenda{list-style:none;padding:0;margin:12px 0;border-left:4px solid var(--acc2)}
+.agenda li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:10px 0 10px 14px;position:relative}
+.agenda li::before{content:"";position:absolute;left:-10px;top:16px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--acc2)}
+.ag-t{font:700 14px system-ui;color:var(--acc2);padding-top:2px}.agenda p{margin:.2em 0 0}
+.lista-montaje{line-height:1.7}
+.ruta{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:16px 0;padding:0;list-style:none;counter-reset:s}
+.ruta li a{display:block;height:100%;background:#fff;border:1.5px solid #c9d3de;border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.ruta li a:hover{border-color:var(--acc);box-shadow:0 6px 18px rgba(16,30,46,.16)}
+.ruta b{display:block;font-size:1.05rem}.ruta small{color:var(--muted)}.ruta .rn{display:inline-block;background:var(--ink);color:#fff;border-radius:14px;padding:2px 10px;font:700 13px system-ui;margin-bottom:6px}
+.ruta .bloque{grid-column:1/-1;font:700 15px system-ui;color:var(--acc2);margin:6px 0 -4px}
+.pasaporte{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
+.pasaporte div{border:2px dashed #9aa8b6;border-radius:14px;min-height:120px;padding:8px;text-align:center;font:700 13px system-ui;display:flex;flex-direction:column;justify-content:space-between;background:#fff}
+.pasaporte span{display:block;width:64px;height:64px;margin:6px auto;border-radius:50%;border:2px solid #c9d3de}
+@media (max-width:700px){.pasaporte{grid-template-columns:repeat(2,1fr)}}
+.puertos-t td:first-child{white-space:nowrap}.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px;border:1px solid rgba(0,0,0,.3)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:14px 0}
+.mods>div{background:#fff;border:1.5px solid #c9d3de;border-radius:14px;padding:12px}.mods img{width:100%;height:auto}.mods b{display:block;margin-top:4px}.mods small{color:var(--muted)}
+.edades a .ed-n{display:block;font-size:.85rem;color:var(--muted);margin-top:6px}
+@media print{.carr-b,.carr-ns{display:none}.carr-t{display:block}.sl{margin-bottom:10px;break-inside:avoid}}
