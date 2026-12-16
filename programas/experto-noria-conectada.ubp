@@ -13,7 +13,7 @@ scroll_text (getIPAddress)
 script 40 208 {
 whenStarted
 forever {
-  peticion = ('[net:httpServerGetRequest]' false 80)
+  peticion = ('[net:httpServerGetRequest]' (booleanConstant false) 80)
   if ((size peticion) > 0) {
     if (('eng steam' 7) > 300) {
       '[net:respondToHttpRequest]' '200 OK' 'La noria está PARADA: llueve'

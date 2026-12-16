@@ -35,7 +35,7 @@ class M(A):
 class Bool(A):
     def __init__(s, v): s.v = v
     def html(s): return f'<span class="mb-bool {"on" if s.v else "off"}"></span>'
-    def gp(s): return "true" if s.v else "false"
+    def gp(s): return "(booleanConstant " + ("true" if s.v else "false") + ")"
 
 
 class V(A):

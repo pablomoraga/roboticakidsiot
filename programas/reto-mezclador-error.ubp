@@ -6,7 +6,7 @@ variables encendido
 
 script 40 40 {
 whenStarted
-encendido = false
+encendido = (booleanConstant false)
 forever {
   if ('eng touching' 2) {
     encendido = (not encendido)
