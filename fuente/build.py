@@ -9,7 +9,7 @@ import paginas as PG
 ROOT = "/home/claude/kx/docs"
 URL = "https://pablomoraga.github.io/roboticakidsiot/"
 CC = "/home/claude/cc/docs"
-OLD = "/home/claude/rk"
+OLD = "/home/claude/rk_old"
 LIBS = "/home/claude/kx/libs"
 VER = "1"
 

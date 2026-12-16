@@ -135,7 +135,7 @@ reto(slug="comba", n=5, titulo="Máquina de saltar a la comba", sub="Tú control
      niveles=["La cuerda gira, se para en el centro y cambia de sentido.", "Que el zumbador marque el ritmo como un metrónomo.", "Modo «difícil»: acelera poco a poco y cuenta los saltos."],
      mejoras=["<b>Cuerda ligera.</b> Usa un cordón fino o una goma de pelo larga: una cuerda pesada frena el motor y hace que el servo tiemble.",
               "<b>Ancla la máquina.</b> Pon peso sobre la base (un libro) o sujétala con un compañero: al girar, la manivela la hace bailar.",
-              "<b>Dos máquinas enfrentadas.</b> Si tenéis dos kits, montad una a cada lado y sincronizadlas con el mismo joystick: ¡comba de verdad!"],
+              "<b>Dos máquinas enfrentadas.</b> Si tenéis dos kits, montad una a cada lado y manejadlas con el mismo joystick, como una comba de verdad."],
      test=[("¿Qué hace la manivela?", ["Hace un círculo amplio con la cuerda", "Frena el motor", "Mide la velocidad"], 0),
            ("Con el joystick en reposo, la velocidad es…", ["100", "0", "-100"], 1),
            ("¿Por qué el joystick va al puerto 3 verde?", ["Usa I2C", "Está roto", "Usa pilas"], 0)],

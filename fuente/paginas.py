@@ -36,7 +36,7 @@ def build(g, ins):
             ("taller/index.html", "Taller de 10 sesiones", "Una ruta de diez horas, minuto a minuto, con pasaporte e insignias.", "taller"),
             ("saber/index.html", "Para saber más", "Revisión de programas, la placa por dentro, problemas frecuentes y metodología.", "saber")]
     body = (f'<section class="hero"><div class="hero-txt"><p class="kicker">Robótica para talleres y aula</p><h1>{g["MARCA"]}</h1>'
-            '<p class="lead">Construye máquinas de LEGO Technic y dales vida con una placa de colores.</p>'
+            '<p class="lead">Una placa con puertos de colores, piezas tipo LEGO Technic y programas de bloques.</p>'
             '<p>Material para talleres y aula, de 8 a 13 años, con el kit <b>Kidsbits STEAM Engineering IoT</b> y <b>MicroBlocks</b>. '
             'Cada actividad trae su programa listo para abrir.</p>'
             '<p><a class="btn" href="taller/index.html">Ver el taller de 10 sesiones</a> <a class="btn btn2" href="actividades.html">Buscar actividades</a></p>'
@@ -104,7 +104,7 @@ def build(g, ins):
                  ("Pulsa el icono del cable USB y elige el puerto de la placa.", "El icono se pone verde cuando está conectada.", None, "p", ()),
                  ("La primera vez, instala el firmware.", "Menú de la rueda dentada → «actualizar el firmware en la placa» (elige ESP32). Si falla, mantén pulsado BOOT al empezar.", None, "p", ()),
                  ("Añade la biblioteca <b>KidsIOT Engineering</b>.", "«Añadir biblioteca» → carpeta de kits y placas. O usa el botón «Abre MicroBlocks» de cualquier actividad: ya la trae cargada.", None, "p", ()),
-                 ("Prueba un bloque: haz clic en «di Hola».", "Si la placa contesta, ¡todo listo!", None, "j", ())]) +
+                 ("Prueba un bloque: haz clic en «di Hola».", "Si sale el bocadillo, ya está todo listo.", None, "j", ())]) +
       caja("idea", "Atajo", f'<p>El botón <b>Abre MicroBlocks</b> de cada actividad abre un proyecto vacío con la biblioteca ya cargada. El botón <b>Abrir en MicroBlocks</b> de la solución abre el programa completo.</p>'))
     W("empezar/como-usar.html", "Cómo están hechas las actividades", "Partes de cada ficha.", IN("empezar", "Para empezar") + "<h1>Cómo están hechas las actividades</h1>" +
       '<p>Todas las fichas siguen el mismo orden, para que el alumnado sepa siempre dónde mirar:</p>' +
@@ -195,7 +195,6 @@ def build(g, ins):
         'Todas siguen el mismo orden: <b>objetivo</b>, <b>conecta</b>, <b>paso a paso</b>, <b>pistas</b> y <b>programa completo</b>.</p>'
     for gk, gt, gd in CA.GRUPOS:
         b += f"<h2>{gt}</h2><p>{gd}</p><div class=\"cards\">" + "".join(g["card_act"](a, "../", "") for a in CA.ACT if a["grupo"] == gk) + "</div>"
-    b += caja("docente", "Novedades de esta versión", "<p>Hay cuatro actividades nuevas (Dado electrónico, Juego de reflejos, Theremin invisible y Ventilador con joystick) y todos los programas usan los bloques por puertos de la biblioteca KidsIOT Engineering.</p>")
     W("comenzamos/index.html", "Comenzamos", "Actividades cortas sin montaje.", b)
 
     # ----------------------------------------------------------- RETOS índice y mejoras
@@ -240,7 +239,7 @@ def build(g, ins):
       g["guia"]([("Monta la noria del reto 4 con el sensor de vapor.", None, None, "m", (7, "S")),
                  ("Conéctate a la wifi y enseña la dirección IP.", "Cambia el nombre de la red y la clave por las del centro.", pr10.html([0]), "p", ()),
                  ("Contesta a cada visita con el estado de la noria.", None, pr10.html([1]), "p", ()),
-                 ("Escribe la IP en el navegador del móvil (en la misma wifi).", "¡La noria te contesta!", None, "j", ())]) +
+                 ("Escribe la IP en el navegador del móvil (en la misma wifi).", "La noria contesta con su estado.", None, "j", ())]) +
       g["acciones"]("experto-noria-conectada").replace("../programas", "../programas") +
       caja("docente", "Antes de la sesión", ul(["Prueba con la red del centro: algunas redes educativas bloquean la comunicación entre dispositivos. Un punto de acceso del móvil suele funcionar.",
                                                  "El programa usa las bibliotecas WiFi y HTTP server de MicroBlocks."])))

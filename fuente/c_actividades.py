@@ -92,7 +92,7 @@ act(slug="contador-toques", n=5, grupo="botones", titulo="Contador de toques", e
     pasos=[("Conecta el <b>sensor táctil</b> al <b>puerto 2</b> y el <b>zumbador</b> al <b>puerto 6</b>.", "Tócalo con la yema del dedo, sin apretar.", None),
            ("Crea la variable <b>toques</b> y ponla a 0 al empezar.", None, frag(al_empezar(), asigna("toques", 0))),
            ("Por siempre: espera a que lo toquen, suma 1 y enseña el número.", None, frag(espera_hasta(tocando()), aumenta("toques", 1), texto(V("toques")))),
-           ("Espera también a que quiten el dedo.", "Si no, ¡contaría cientos de toques en un segundo!", frag(espera_hasta(no(tocando()))))],
+           ("Espera también a que quiten el dedo.", "Si no, contaría cientos de toques en un segundo.", frag(espera_hasta(no(tocando()))))],
     prog=p, predice="Si quitas la última espera, ¿cuántos toques contará con un solo toque largo?",
     sube=["Cuando llegues a 10, que suene una melodía de premio.", "Juego: ¿quién da más toques en 10 segundos?", "Que el contador vuelva a 0 al llegar a 20."],
     contenidos=["variables", "esperar hasta"], observar=["Explica por qué hacen falta dos esperas."])
@@ -129,7 +129,7 @@ act(slug="reflejos", n=7, grupo="botones", titulo="Juego de reflejos", edad=E10,
     prog=p, predice="¿Tardarás más con los ojos cerrados (solo oyendo) o mirando la placa?",
     pistas=["El cronómetro está en la categoría Control (o Tiempo, según la versión)."],
     sube=["Si pulsas antes del pitido, que diga «¡Trampa!».", "Guarda el mejor tiempo de la clase en una variable «récord».", "Haz 5 intentos y calcula la media."],
-    sabias=("Tus reflejos", "Una persona tarda entre 200 y 300 milisegundos en reaccionar a un sonido. ¡Menos de un tercio de segundo!"),
+    sabias=("Tus reflejos", "Una persona tarda entre 200 y 300 milisegundos en reaccionar a un sonido. Menos de un tercio de segundo."),
     contenidos=["tiempo", "azar", "variables"], observar=["Recoge y compara datos de la clase (Matemáticas: media)."])
 
 # ------------------------------------------------------------------ 08
@@ -158,7 +158,7 @@ act(slug="alarma-lluvia", n=9, grupo="sensores", titulo="Alarma de lluvia", edad
            ("Espía el sensor seco y con una gota de agua. Apunta los dos números.", "Moja solo la punta del dedo y toca las rayas.", p.html([0])),
            ("Si el número pasa de 300, avisa.", "300 es el <b>umbral</b>: el número que separa seco de mojado. Pon el tuyo, entre los dos que apuntaste.", p.html([1]))],
     prog=p, predice="Si el umbral fuera 900, ¿avisaría con una sola gota?",
-    sube=["Cuando esté seco, que diga «Hace sol».", "Haz tres niveles: seco, unas gotas y ¡tormenta!", "¿Dónde pondrías esta alarma en casa o en el cole?"],
+    sube=["Cuando esté seco, que diga «Hace sol».", "Haz tres niveles: seco, unas gotas y tormenta.", "¿Dónde pondrías esta alarma en casa o en el cole?"],
     ojo="No mojes nunca la placa: solo las rayas del sensor, con poca agua. Sécalo al terminar.",
     contenidos=["sensor analógico", "umbral", "comparar"], observar=["Elige un umbral a partir de dos medidas."])
 
@@ -189,7 +189,7 @@ act(slug="sensor-aparcamiento", n=11, grupo="sensores", titulo="Sensor de aparca
     pasos=[("Pincha el <b>ultrasonidos</b> en su <b>adaptador</b> y conéctalo al <b>puerto 9</b>. El zumbador, al 6.", "VCC con VCC, Trig con Trig, Echo con Echo y GND con GND.", None),
            ("Espía la distancia y acerca la mano.", "El número son centímetros. Si no ve nada, da 400.", p.html([0])),
            ("Guarda la distancia en la variable <b>d</b>.", None, frag(asigna("d", distancia()))),
-           ("Si está a menos de 40 cm, pita y espera <b>d × 10</b> milisegundos.", "Cuanto más cerca, más corta la espera… ¡y más rápidos los pitidos!", p.html([1]))],
+           ("Si está a menos de 40 cm, pita y espera <b>d × 10</b> milisegundos.", "Cuanto más cerca, más corta la espera y más seguidos los pitidos.", p.html([1]))],
     prog=p, predice="Si pones la mano a 10 cm, ¿cuántos milisegundos esperará entre pitidos?",
     sube=["A menos de 5 cm, que pite sin parar y diga «¡STOP!».", "Haz una regla que diga lo que mide una caja.", "Pon el sensor en la puerta y cuenta cuántas personas pasan."],
     sabias=("Como los murciélagos", "El sensor lanza un grito que no oímos (ultrasonido) y mide cuánto tarda el eco en volver."),
@@ -224,7 +224,7 @@ act(slug="mando-magico", n=13, grupo="sensores", titulo="El mando mágico", edad
            ("Guarda la tecla en una variable y compara con tus códigos.", "Cambia 69 y 70 por los códigos de tu mando.", p.html([1]))],
     prog=p, predice="¿Funcionará el mando si tapas el receptor con la mano?",
     pistas=["«recibe el código IR» se queda esperando hasta que pulses una tecla."],
-    sube=["Convierte el mando en un piano de 9 notas.", "Que la tecla OK escriba un mensaje secreto.", "Combínalo con el motor: ¡manéjalo con el mando!"],
+    sube=["Convierte el mando en un piano de 9 notas.", "Que la tecla OK escriba un mensaje secreto.", "Combínalo con el motor y manéjalo con el mando."],
     sabias=("Luz que no vemos", "El mando envía luz infrarroja. Mírala con la cámara del móvil: al pulsar, verás parpadear el piloto."),
     contenidos=["códigos", "comparar", "variables"], observar=["Registra datos en una tabla y los usa en el programa."])
 
@@ -239,7 +239,7 @@ act(slug="motor-en-marcha", n=14, grupo="motores", titulo="Motor en marcha", eda
            ("Haz clic en estos dos bloques sueltos.", "Prueba velocidades de 0 a 100 y los dos sentidos.", p.html([0, 1])),
            ("Si pulsas, gira; si no, para.", None, p.html([2]))],
     prog=p, predice="¿Qué crees que pasa con velocidad 0?",
-    sube=["Que cada pulsación cambie el sentido.", "Que gire 3 segundos y se pare solo (usa «durante»).", "Pega una flecha de papel en el eje: ¡ruleta de la suerte!"],
+    sube=["Que cada pulsación cambie el sentido.", "Que gire 3 segundos y se pare solo (usa «durante»).", "Pega una flecha de papel en el eje y tendrás una ruleta."],
     docente="Este es el motor de casi todos los retos. Si el servo «se arrastra» con velocidad 0, usa siempre «deten servo».",
     contenidos=["actuadores", "si… si no"], observar=["Distingue entrada (botón) y salida (motor)."])
 
