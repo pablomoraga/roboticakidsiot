@@ -70,6 +70,8 @@ class R(A):
 
     def gp(s):
         g = REPGP.get(s.op, s.op)
+        if g in ("and", "or"):
+            return f"({g} {s.args[0].gp()} {s.args[1].gp()})"
         if g in INFIX:
             return f"({s.args[0].gp()} {g} {s.args[1].gp()})"
         name = g if g.replace("_", "").isalnum() else f"'{g}'"

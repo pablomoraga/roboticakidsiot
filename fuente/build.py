@@ -224,7 +224,14 @@ LIBFILES = {"eng": ["KidsIOT Engineering.ubl", "Servo.ubl", "Tone.ubl", "IR Remo
 
 
 def ubp(nombre, desc, prog):
-    libs = LIBFILES["eng"] + (LIBFILES["red"] if prog.red else [])
+    main = prog.gp_main(desc)
+    libs = ["KidsIOT Engineering.ubl"]
+    if "scroll_text" in main:
+        libs.append("LED Display.ubl")
+    if "'attach buzzer to pin'" in main or "'play frequency'" in main:
+        libs.append("Tone.ubl")
+    if prog.red:
+        libs += LIBFILES["red"]
     txt = prog.gp_main(desc) + "".join("\n\n" + open(f"{LIBS}/{f}").read() for f in libs)
     open(f"{ROOT}/programas/{nombre}.ubp", "w").write(txt)
     return nombre
